@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+class Solution
+{
+public:
+    void pattern7(int n)
+    {
+        for (int i = 1; i <= n; i++)
+        {
+            for (int j = 1; j <= n - i; j++)
+            {
+                cout << " ";
+            }
+            for (int k = 1; k <= 2 * i - 1; k++)
+            {
+                cout << "*";
+            }
+            cout << endl;
+        }
+    }
+};
+
+int main()
+{
+    Solution s;
+    s.pattern7(4);
+    return 0;
+}
